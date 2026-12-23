@@ -1,4 +1,4 @@
-# Sales-Rep-Website-Project-with-Java-Springboot
+# Sales Management System
 
 ## What I Learned During the Project Development Process
 
